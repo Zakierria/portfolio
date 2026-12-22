@@ -15,6 +15,7 @@
         <a href="#about">About</a>
         <a href="#skills">Skills</a>
         <a href="#projects">Projects</a>
+        <a href="#demos">Demos</a>
         <a href="#contact">Contact</a>
       </div>
     </nav>
@@ -27,8 +28,12 @@
         <p class="eyebrow">GraviZee // FUTURE GAME DEVELOPER</p>
         <h1>Dreaming up little worlds, one line of code at a time.</h1>
         <p class="intro">Welcome to my portfolio! I am learning web development while exploring game programming, software engineering, and the joy of making things people can play.</p>
-        <a class="button" href="#projects">Wanna see my projects?</a>
+        <div class="hero-actions">
+          <a class="button" href="#projects">Wanna see my projects?</a>
+          <button class="button" id="quick-game-button" type="button">Play a quick game</button>
+        </div>
         <p class="button-note">Please say yes :)</p>
+        <p class="button-note" id="quick-game-message" aria-live="polite" hidden></p>
       </div>
       <img class="hero-image" src="img/hero-photo.jpg" alt="ME holding a plush toy">
     </section>
@@ -66,8 +71,25 @@
       <p class="eyebrow">MY RECENT WORK</p>
       <h2>Projects</h2>
       <div class="project-list">
-        <article class="project-card" tabindex="0">
+        <article class="project-card">
           <div class="project-number">01</div>
+          <h3>Run Rabbit | 3D Horror Puzzle Game</h3>
+          <p class="project-date">September 2026 - November 2026</p>
+          <div class="project-details">
+            <p>Collaborated on a 3-person team to develop a 3D horror puzzle game in Godot using GDScript. Built interactions for objects, doors, keys, and puzzles, and helped create a fuse box power system and hiding mechanics. Designed interactive environments with TrenchBroom and funcGodot, and tested gameplay, collisions, and scene integration.</p>
+            <a href="https://github.com/Zakierria/RunRabbit" target="_blank" rel="noopener noreferrer">View on GitHub &rarr;</a>
+          </div>
+        </article>
+        <article class="project-card">
+          <div class="project-number">02</div>
+          <h3>FindMyWay | Human-Computer Interaction Project</h3>
+          <p class="project-date">September 2026 - November 2026</p>
+          <div class="project-details">
+            <p>Collaborated on the design of a hospital navigation application focused on improving accessibility and helping patients navigate healthcare facilities. Participated in user research, needfinding surveys, storyboarding, and prototype development to evaluate user needs and application usability.</p>
+          </div>
+        </article>
+        <article class="project-card">
+          <div class="project-number">03</div>
           <h3>2D Platformer</h3>
           <p class="project-date">October 2026</p>
           <div class="project-details">
@@ -75,40 +97,41 @@
             <a href="https://github.com/Zakierria/Super-Zario-2D-Platformer" target="_blank" rel="noopener noreferrer">View on GitHub &rarr;</a>
           </div>
         </article>
-        <article class="project-card" tabindex="0">
-          <div class="project-number">02</div>
+        <article class="project-card">
+          <div class="project-number">04</div>
           <h3>Pac-Man Inspired Game</h3>
           <p class="project-date">September 2026</p>
           <div class="project-details">
             <p>Developed with Lua and LÖVE2D, using grid-based movement, wall collisions, collectible coins, score tracking, and a tile-based maze. Added keyboard controls, player feedback, a start menu, pause and resume, and a countdown timer.</p>
+            <a href="https://github.com/Zakierria/pacman" target="_blank" rel="noopener noreferrer">View on GitHub &rarr;</a>
           </div>
         </article>
-        <article class="project-card" tabindex="0">
-          <div class="project-number">03</div>
+        <article class="project-card">
+          <div class="project-number">05</div>
           <h3>Georgia Home Finder | Capstone</h3>
           <p class="project-date">May 2026 - July 2026</p>
           <div class="project-details">
             <p>Collaborated with a team of 3 other developers on a full-stack web application for exploring and comparing 150+ Georgia counties. Developed and integrated 5+ REST API endpoints for county data and search, and contributed through GitHub pull requests, feature branches, testing, and debugging.</p>
           </div>
         </article>
-        <article class="project-card" tabindex="0">
-          <div class="project-number">04</div>
+        <article class="project-card">
+          <div class="project-number">06</div>
           <h3>Spring Boot Game API</h3>
           <p class="project-date">April 2026 - May 2026</p>
           <div class="project-details">
             <p>Designed 7+ REST API endpoints for player interactions and game functionality. Implemented services to track player progress, sessions, and gameplay events, applying object-oriented programming, MVC architecture, and Git version control.</p>
           </div>
         </article>
-        <article class="project-card" tabindex="0">
-          <div class="project-number">05</div>
+        <article class="project-card">
+          <div class="project-number">07</div>
           <h3>Interactive Java 3D Gallery</h3>
           <p class="project-date">April 2026 - May 2026</p>
           <div class="project-details">
             <p>Built an interactive virtual gallery with 10+ rendered objects using Java 3D and object-oriented programming. Implemented scene graph transformations, camera navigation, object picking, and dynamic lighting while optimizing rendering performance.</p>
           </div>
         </article>
-        <article class="project-card" tabindex="0">
-          <div class="project-number">06</div>
+        <article class="project-card">
+          <div class="project-number">08</div>
           <h3>Fridge Scanner App</h3>
           <p class="project-date">August 2025 - November 2025</p>
           <div class="project-details">
@@ -116,6 +139,88 @@
           </div>
         </article>
       </div>
+    </section>
+
+    <!-- Screenshots and playable demos can be added here as they become available. -->
+    <section id="demos" class="section demos-section">
+      <p class="eyebrow">TAKE A CLOSER LOOK</p>
+      <h2>Demos &amp; Screenshots</h2>
+      <div class="demo-list">
+        <article class="demo-card">
+          <h3>Run Rabbit | 3D Horror Puzzle Game</h3>
+          <iframe
+            class="demo-video"
+            src="https://www.youtube-nocookie.com/embed/AN4xYIw4F9Q"
+            title="Run Rabbit game demo"
+            loading="lazy"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen>
+          </iframe>
+          <a class="demo-link" href="https://www.youtube.com/watch?v=AN4xYIw4F9Q" target="_blank" rel="noopener noreferrer">Watch on YouTube &rarr;</a>
+        </article>
+        <article class="demo-card">
+          <h3>Run Rabbit | No Enemy Gameplay</h3>
+          <iframe
+            class="demo-video"
+            src="https://www.youtube-nocookie.com/embed/WadLMfjlLKs?mute=1"
+            title="Run Rabbit no enemy gameplay demo"
+            loading="lazy"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen>
+          </iframe>
+          <a class="demo-link" href="https://youtu.be/WadLMfjlLKs" target="_blank" rel="noopener noreferrer">Watch on YouTube &rarr;</a>
+        </article>
+        <article class="demo-card">
+          <h3>FindMyWay | Project Recording</h3>
+          <video class="demo-video" controls preload="metadata" playsinline aria-label="FindMyWay project recording">
+            <source src="videos/FindMyWay%20recording.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+          </video>
+        </article>
+        <article class="demo-card">
+          <h3>Pac-Man Inspired Game</h3>
+          <video class="demo-video" controls preload="metadata" playsinline aria-label="Pac-Man gameplay demo">
+            <source src="videos/pacman%20game%20.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+          </video>
+        </article>
+        <article class="demo-card">
+          <h3>2D Platformer</h3>
+          <iframe
+            class="demo-video"
+            src="https://www.youtube-nocookie.com/embed/KJASC5qvsMY"
+            title="2D Platformer gameplay demo"
+            loading="lazy"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen>
+          </iframe>
+          <a class="demo-link" href="https://youtu.be/KJASC5qvsMY" target="_blank" rel="noopener noreferrer">Watch on YouTube &rarr;</a>
+          <div class="platformer-slideshow" id="platformer-slideshow" role="region" aria-label="2D Platformer screenshots">
+            <figure class="platformer-slide">
+              <a href="https://raw.githubusercontent.com/Zakierria/Super-Zario-2D-Platformer/main/screenshots/gameplay.png" target="_blank" rel="noopener noreferrer">
+                <img src="https://raw.githubusercontent.com/Zakierria/Super-Zario-2D-Platformer/main/screenshots/gameplay.png" alt="Gameplay screenshot from the 2D Platformer">
+              </a>
+              <figcaption>Gameplay</figcaption>
+            </figure>
+            <figure class="platformer-slide" hidden>
+              <a href="https://raw.githubusercontent.com/Zakierria/Super-Zario-2D-Platformer/main/screenshots/gameoverscreen.png" target="_blank" rel="noopener noreferrer">
+                <img src="https://raw.githubusercontent.com/Zakierria/Super-Zario-2D-Platformer/main/screenshots/gameoverscreen.png" alt="Game over screen from the 2D Platformer">
+              </a>
+              <figcaption>Game over screen</figcaption>
+            </figure>
+            <div class="slideshow-controls">
+              <button class="slideshow-button" type="button" data-step="-1" aria-label="Previous screenshot">Previous</button>
+              <p class="slideshow-count" aria-live="polite">Screenshot 1 of 2</p>
+              <button class="slideshow-button" type="button" data-step="1" aria-label="Next screenshot">Next</button>
+            </div>
+          </div>
+          <a class="demo-link" href="https://github.com/Zakierria/Super-Zario-2D-Platformer" target="_blank" rel="noopener noreferrer">View game on GitHub &rarr;</a>
+        </article>
+      </div>
+      <p class="demo-note">More project screenshots and media will be added as they become available.</p>
     </section>
 
     <!-- Contact section: update the email address with your own address. -->
@@ -135,5 +240,29 @@
   <footer>
     <p>&copy; 2026 Zakierria Palmore. Built while learning.</p>
   </footer>
+  <script>
+    // Show one screenshot at a time when the slideshow buttons are clicked.
+    const slideshow = document.querySelector("#platformer-slideshow");
+    const slides = slideshow.querySelectorAll(".platformer-slide");
+    const slideCount = slideshow.querySelector(".slideshow-count");
+    let currentSlide = 0;
+
+    slideshow.querySelectorAll(".slideshow-button").forEach((button) => {
+      button.addEventListener("click", () => {
+        slides[currentSlide].hidden = true;
+        currentSlide = (currentSlide + Number(button.dataset.step) + slides.length) % slides.length;
+        slides[currentSlide].hidden = false;
+        slideCount.textContent = "Screenshot " + (currentSlide + 1) + " of " + slides.length;
+      });
+    });
+
+    const quickGameButton = document.querySelector("#quick-game-button");
+    const quickGameMessage = document.querySelector("#quick-game-message");
+
+    quickGameButton.addEventListener("click", () => {
+      quickGameMessage.textContent = "Hold your horses!! They're coming.";
+      quickGameMessage.hidden = false;
+    });
+  </script>
 </body>
 </html>
