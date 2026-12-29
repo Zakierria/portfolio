@@ -251,13 +251,17 @@ h2 {
 
 .project-card {
 	flex: 1 1 30%;
+	display: flex;
+	flex-direction: column;
 	min-height: 250px;
 	border-top: 8px solid var(--berry);
 	transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
 .project-details {
-	display: block;
+	display: flex;
+	flex: 1;
+	flex-direction: column;
 }
 
 .project-card:hover,
@@ -267,6 +271,7 @@ h2 {
 }
 
 .project-card .project-details a {
+	align-self: flex-start;
 	opacity: 0;
 	pointer-events: none;
 	transition: opacity 0.2s ease;
@@ -276,6 +281,19 @@ h2 {
 .project-card:focus-within .project-details a {
 	opacity: 1;
 	pointer-events: auto;
+}
+
+.project-card .project-details .project-demo-button {
+	align-self: flex-start;
+	color: var(--white);
+	margin-top: auto;
+	opacity: 1;
+	pointer-events: auto;
+}
+
+.project-card .project-details .project-demo-button:hover,
+.project-card .project-details .project-demo-button:focus-visible {
+	color: var(--white);
 }
 
 .project-date {
